@@ -1,0 +1,33 @@
+
+
+
+					VIBE CODING GUIDE
+
+
+SDLC (Software Development Life cycle):
+	https://www.youtube.com/watch?v=kSU2MPeptpM
+
+
+About SAAS:
+	https://www.youtube.com/watch?v=gvUD1cIi7vo
+
+
+
+About Cursor:
+	https://www.youtube.com/watch?v=rwxRoYzwkyM
+
+	https://www.youtube.com/watch?v=tZrcbuEHkmg
+
+	https://www.youtube.com/watch?v=oFAPQv5UikM
+
+
+Prompt Engineering for Vibe coding:
+	https://www.youtube.com/watch?v=uwA3MMYBfAQ
+
+
+
+Overview of System Design Terms:
+	https://www.youtube.com/watch?v=s9Qh9fWeOAk
+
+
+
